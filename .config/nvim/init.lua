@@ -93,6 +93,7 @@ require('mini.diff').setup({
 require('mini.git').setup()
 require('mini.icons').setup()
 require('mini.jump').setup()
+require('mini.jump2d').setup()
 require('mini.pairs').setup({
     modes = { command = true },
 })
