@@ -1,0 +1,120 @@
+@define-color foreground #ffeedd;
+@define-color backlight #ccffeedd;
+@define-color background transparent;
+@define-color dark #1c1c1c;
+@define-color black #3d352a;
+@define-color lightblack #554444;
+@define-color tlightblack rgba(85, 68, 68, 0.8);
+@define-color red #cd5c5c;
+@define-color lightred #cc5533;
+@define-color green #86af80;
+@define-color lightgreen #88cc22;
+@define-color yellow #e8ae5b;
+@define-color lightyellow #ffa75d;
+@define-color blue #6495ed;
+@define-color lightblue #87ceeb;
+@define-color magenta #deb887;
+@define-color cyan #b0c4de;
+@define-color tcyan rgba(176, 196, 222, 0.8);
+@define-color white #bbaa99;
+@define-color lightwhite #ddccbb;
+@define-color tdark rgba(28, 28, 28, 0.8);
+
+/* Main Window */
+#window {
+    margin: 0px;
+    border: 0px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0);
+    font-family: "Source Code Pro";
+    font-size: 16px;
+    color: @magenta;
+}
+
+/* Outer Container */
+#outer-box {
+    margin: 0px;
+    padding: 10px;
+    background-color: transparent;
+    border-radius: 10px;
+}
+
+/* Input Bar (Search Box) */
+#input {
+    margin: 0px;
+    padding: 11px;
+    color: @lightgreen;
+    background-color: @tlightblack;
+    border: 2px solid @foreground;
+    border-radius: 15px 15px 0px 0px;
+    font-family: "Source Code Pro";
+    font-size: 18px;
+}
+
+#entry {
+    color: @lightgreen;
+    background-color: transparent;
+}
+
+#text {
+    margin: 0px 0.3em 0em 0em;
+    color: inherit;
+}
+
+/* Results Scroll Area and List */
+#scroll {
+    margin: 0px;
+    border-radius: 0px 0px 15px 15px;
+    border: 0px 2px 2px 2px;
+    border-color: @foreground;
+    background-color: @tdark;
+}
+
+#inner-box {
+    margin: 0px;
+    padding: 8px;
+    background-color: transparent;
+}
+
+/* Individual List Items */
+#element {
+    padding: 3px;
+    border-radius: 4px;
+    background-color: transparent;
+    color: @foreground;
+}
+
+#element-text {
+    background-color: inherit;
+    color: inherit;
+}
+
+/* Selected Item Styling */
+#element:selected {
+    background-color: @blue;
+    color: @dark;
+}
+
+#element-text:selected {
+    background-color: @blue;
+    color: @dark;
+}
+
+/* Active and Urgent State overrides */
+#element.active {
+    color: @lightblue;
+}
+
+#element.urgent {
+    color: @lightred;
+}
+
+#element:selected.active {
+    background-color: @lightblue;
+    color: @dark;
+}
+
+#element:selected.urgent {
+    background-color: @lightred;
+    color: @dark;
+}

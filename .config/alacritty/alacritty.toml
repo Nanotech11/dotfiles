@@ -6,8 +6,5 @@ import = [
     './alacritty-theme/themes/kitty.toml'
 ]
 
-[mouse]
-hide_when_typing = true
-
 # [terminal]
 # shell = 'fish' # Only needed if chsh does not work

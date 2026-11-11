@@ -1,0 +1,42 @@
+{
+    "position": "bottom",
+    "modules-left": [
+        "sway/workspaces",
+        "sway/mode",
+    ],
+    "modules-right": [
+        "network",
+        "disk",
+        "memory",
+        "cpu",
+        "clock"
+    ],
+    
+    "network": {
+        "interface": "*",
+        "format-ethernet": "Net: {ipaddr} ({bandwidthDownBits})",
+        "format-disconnected": "Net: down",
+        "interval": 1
+    },
+
+    "disk": {
+        "path": "/",
+        "format": "Disk: {percentage_used}% ({used} / {total})",
+        "interval": 30
+    },
+
+    "memory": {
+        "format": "Mem: {percentage}% ({used} / {total})",
+        "interval": 1
+    },
+
+    "cpu": {
+        "format": "CPU: {usage}%",
+        "interval": 1
+    },
+
+    "clock": {
+        "format": "{:%Y-%m-%d %H:%M:%S}",
+        "interval": 1
+    }
+}

@@ -1,0 +1,16 @@
+* {
+    font-family: "DejaVu Sans Mono", monospace;
+    font-size: 11px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #080808;
+    color: #f0f0f0;
+}
+
+#network, #disk, #memory, #cpu, #clock, #mode, #workspaces {
+    background: #181818;
+    margin: 0 4px;
+    padding: 0 8px;
+}
