@@ -1,8 +1,8 @@
 # Setup headless outputs for VNC
 output HEADLESS-1 resolution 2560x1440 position 0,0
 output HEADLESS-2 resolution 1920x1080 position 2560,0
-exec sleep 1 && wayvnc --output HEADLESS-1 -S /tmp/wayvnc-1.sock 0.0.0.0 5900
-exec sleep 1 && wayvnc --output HEADLESS-2 -S /tmp/wayvnc-2.sock 0.0.0.0 5901
+exec sleep 1 && wayvnc --max-fps=60 --output HEADLESS-1 -S /tmp/wayvnc-1.sock 0.0.0.0 5900
+exec sleep 1 && wayvnc --max-fps=60 --output HEADLESS-2 -S /tmp/wayvnc-2.sock 0.0.0.0 5901
 
 set $mod Mod1
 set $sup Mod4
