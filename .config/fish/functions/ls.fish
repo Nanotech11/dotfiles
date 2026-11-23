@@ -1,3 +1,3 @@
 function ls --wraps=eza
-    eza -F $argv
+    eza $argv
 end

@@ -1,3 +1,3 @@
 function ll --wraps=eza
-    eza -laF $argv
+    eza -la $argv
 end
