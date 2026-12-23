@@ -94,9 +94,6 @@ require('mini.git').setup()
 require('mini.icons').setup()
 require('mini.jump').setup()
 require('mini.jump2d').setup()
-require('mini.pairs').setup({
-    modes = { command = true },
-})
 require('mini.snippets').setup()
 require('mini.splitjoin').setup()
 require('mini.statusline').setup()
@@ -143,7 +140,6 @@ require('snacks').setup({
             },
         },
     },
-    quickfile = { enabled = true },
     scope = { enabled = true },
     words = { enabled = true },
 })
@@ -200,7 +196,6 @@ vim.lsp.config('lua_ls', {
 
 vim.lsp.enable({
     'asm_lsp',
-    'basedpyright',
     'clangd',
     'gopls',
     'java_language_server',

@@ -2,7 +2,7 @@ line-length = 120
 
 [lint]
 select = ['ALL']
-ignore = ['CPY', 'D', 'INP', 'E501', 'PTH123', 'T20']
+ignore = ['CPY', 'D', 'INP', 'B905', 'E501', 'PTH123', 'T20']
 
 [lint.flake8-quotes]
 inline-quotes = 'single'
