@@ -55,7 +55,6 @@ vim.api.nvim_create_autocmd('PackChanged', {
 
 vim.pack.add({
     -- Colorschemes
-    { src = 'https://github.com/ellisonleao/gruvbox.nvim' },
     { src = 'https://github.com/folke/tokyonight.nvim' },
     { src = 'https://github.com/navarasu/onedark.nvim' },
     { src = 'https://github.com/rebelot/kanagawa.nvim' },
@@ -94,6 +93,26 @@ require('mini.git').setup()
 require('mini.icons').setup()
 require('mini.jump').setup()
 require('mini.jump2d').setup()
+require('mini.move').setup({
+    mappings = {
+        left = '<C-h>',
+        right = '<C-l>',
+        down = '<C-j>',
+        up = '<C-k>',
+
+        line_left = nil,
+        line_right = nil,
+        line_down = '<C-j>',
+        line_up = '<C-k>',
+    },
+})
+require('mini.pairs').setup({
+    mappings = {
+        ['"'] = { action = 'closeopen', pair = '""', neigh_pattern = '.^', register = { cr = false } },
+        ["'"] = { action = 'closeopen', pair = "''", neigh_pattern = '.^', register = { cr = false } },
+        ['`'] = { action = 'closeopen', pair = '``', neigh_pattern = '.^', register = { cr = false } },
+    },
+})
 require('mini.snippets').setup()
 require('mini.splitjoin').setup()
 require('mini.statusline').setup()
@@ -258,8 +277,6 @@ vim.keymap.set('i', 'jk', '<C-[>')
 vim.keymap.set('n', '<leader>w', '<cmd>write<CR>')
 vim.keymap.set('n', '<leader>q', '<cmd>quit<CR>')
 vim.keymap.set('n', '<leader>lf', vim.lsp.buf.format)
-vim.keymap.set('v', 'J', ":m '>+1<CR>gv=gv")
-vim.keymap.set('v', 'K', ":m '<-2<CR>gv=gv")
 for _, op in ipairs({ 'c', 'C', 'd', 'D', 'p', 'P', 's', 'S', 'x', 'X', 'y', 'Y' }) do
     vim.keymap.set({ 'n', 'v' }, '<leader>' .. op, '"+' .. op)
 end
